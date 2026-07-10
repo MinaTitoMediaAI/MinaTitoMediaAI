@@ -1,32 +1,69 @@
-# MinaTitoMediaAI
+# 👋 Hi, I'm Mina Tito
 
-## Media & AI Creator
+<div align="center">
 
-Welcome to my official GitHub profile.
+## 🚀 Founder of MinaTitoMediaAI
 
-### About Me
-- Electronics Engineer
-- AI Automation
-- Social Media Growth
-- Content Creator
+### Electronics Engineer | AI Automation | Social Media Growth
 
-### Skills
-- Artificial Intelligence
-- AI Automation
-- TikTok Marketing
-- Facebook Marketing
-- Instagram Growth
-- Video Editing
-- Digital Marketing
+🌍 Alexandria, Egypt
 
-### Official Links
-- TikTok: https://www.tiktok.com/@.minatito777
-- Instagram: https://www.instagram.com/minatito777
-- Facebook: https://www.facebook.com/MinaaTIIto777
-- LinkedIn: https://www.linkedin.com/in/mina-tito-26191841a
-
-### Contact
-Email: minatito11777@gmail.com
+</div>
 
 ---
-⭐ Building AI, Media & Social Media solutions.
+
+## 👨‍💻 About Me
+
+I'm an Electronics Engineer passionate about Artificial Intelligence, Automation, and Digital Growth.
+
+My goal is to build AI-powered solutions, create useful open-source projects, and help businesses grow using technology.
+
+I'm constantly learning, building, and sharing new ideas.
+
+---
+
+## 🛠 Skills
+
+- Artificial Intelligence
+- AI Automation
+- Prompt Engineering
+- Social Media Growth
+- Electronics Engineering
+- Git & GitHub
+- Digital Marketing
+
+---
+
+## 🌐 Website
+
+https://sites.google.com/view/minatito777
+
+---
+
+## 📱 Connect With Me
+
+- GitHub: https://github.com/MinaTitoMediaAI
+- LinkedIn: https://www.linkedin.com/in/mina-titomediaai-26191841a
+- Facebook: https://www.facebook.com/MinaaTlTo777
+- Instagram: https://www.instagram.com/minatito777
+- TikTok: https://www.tiktok.com/@.minatito777
+
+---
+
+## 🎯 Current Goals
+
+- Build AI Projects
+- Create Open Source Tools
+- Grow MinaTitoMediaAI
+- Learn New Technologies Every Day
+- Share Valuable Content
+
+---
+
+## ⭐ Motto
+
+> Learn. Build. Share. Repeat.
+
+---
+
+Thanks for visiting my profile ❤️
